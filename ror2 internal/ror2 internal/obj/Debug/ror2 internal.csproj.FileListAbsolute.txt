@@ -1,0 +1,6 @@
+C:\Users\willi\source\repos\ror2 internal\ror2 internal\obj\Debug\ror2 internal.csproj.AssemblyReference.cache
+C:\Users\willi\source\repos\ror2 internal\ror2 internal\obj\Debug\ror2 internal.csproj.CoreCompileInputs.cache
+C:\Users\willi\source\repos\ror2 internal\ror2 internal\bin\Debug\RoR2Internal.dll
+C:\Users\willi\source\repos\ror2 internal\ror2 internal\bin\Debug\RoR2Internal.pdb
+C:\Users\willi\source\repos\ror2 internal\ror2 internal\obj\Debug\RoR2Internal.dll
+C:\Users\willi\source\repos\ror2 internal\ror2 internal\obj\Debug\RoR2Internal.pdb
